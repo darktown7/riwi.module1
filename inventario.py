@@ -1,6 +1,4 @@
-nombre = input("ingresa tu nombre: ")
-precio = float(input("ingresa el precio: "))
-cantidad = int(input("ingresa la cantidad: "))
+
 
 while True:
      product_name = input("ingresa tu producto ")
@@ -19,6 +17,7 @@ while True:
 
     except ValueError:
          print ("debe ser un valor entero")
+         print("hola")
 
 
 while True: 
